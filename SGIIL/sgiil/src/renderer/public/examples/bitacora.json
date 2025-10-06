@@ -1,0 +1,202 @@
+[
+  {
+    "nombre_completo": "Ana María Rodríguez Pérez",
+    "nombre_laboratorio": "Laboratorio de Química Orgánica",
+    "asignatura": "Química Orgánica II",
+    "numero_practica": 3,
+    "nombre_practica": "Síntesis de Aspirina",
+    "numero_alumnos": 4,
+    "fecha_y_hora": "2025-01-29 10:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Carlos Alberto Sánchez Gómez",
+    "nombre_laboratorio": "Laboratorio de Física Experimental",
+    "asignatura": "Física I",
+    "numero_practica": 5,
+    "nombre_practica": "Ley de Coulomb",
+    "numero_alumnos": 3,
+    "fecha_y_hora": "2025-01-29 14:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Beatriz Elena González Martín",
+    "nombre_laboratorio": "Laboratorio de Biología Molecular",
+    "asignatura": "Biología Molecular",
+    "numero_practica": 2,
+    "nombre_practica": "Extracción de ADN",
+    "numero_alumnos": 5,
+    "fecha_y_hora": "2025-01-29 16:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Miguel Ángel Torres López",
+    "nombre_laboratorio": "Laboratorio de Ciencias Ambientales",
+    "asignatura": "Ecología",
+    "numero_practica": 1,
+    "nombre_practica": "Medición de la calidad del aire",
+    "numero_alumnos": 6,
+    "fecha_y_hora": "2025-01-28 09:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Laura Pérez Sánchez",
+    "nombre_laboratorio": "Laboratorio de Matemáticas",
+    "asignatura": "Cálculo Diferencial",
+    "numero_practica": 4,
+    "nombre_practica": "Integrales y aplicaciones",
+    "numero_alumnos": 3,
+    "fecha_y_hora": "2025-01-28 13:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Juan José Fernández Gómez",
+    "nombre_laboratorio": "Laboratorio de Física Experimental",
+    "asignatura": "Física II",
+    "numero_practica": 6,
+    "nombre_practica": "Movimiento armónico simple",
+    "numero_alumnos": 5,
+    "fecha_y_hora": "2025-01-28 11:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Marta Jiménez García",
+    "nombre_laboratorio": "Laboratorio de Química Inorgánica",
+    "asignatura": "Química Inorgánica I",
+    "numero_practica": 7,
+    "nombre_practica": "Reacciones redox",
+    "numero_alumnos": 4,
+    "fecha_y_hora": "2025-01-28 15:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Felipe González Martínez",
+    "nombre_laboratorio": "Laboratorio de Biología Molecular",
+    "asignatura": "Genética",
+    "numero_practica": 3,
+    "nombre_practica": "Análisis de mutaciones genéticas",
+    "numero_alumnos": 6,
+    "fecha_y_hora": "2025-01-29 08:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Sofía López Ramírez",
+    "nombre_laboratorio": "Laboratorio de Física Experimental",
+    "asignatura": "Física III",
+    "numero_practica": 2,
+    "nombre_practica": "Óptica geométrica",
+    "numero_alumnos": 4,
+    "fecha_y_hora": "2025-01-28 10:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Eduardo Pérez Martínez",
+    "nombre_laboratorio": "Laboratorio de Química Orgánica",
+    "asignatura": "Química Orgánica I",
+    "numero_practica": 1,
+    "nombre_practica": "Reacción de halogenación",
+    "numero_alumnos": 5,
+    "fecha_y_hora": "2025-01-29 12:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "José Luis Ramírez González",
+    "nombre_laboratorio": "Laboratorio de Ciencias Ambientales",
+    "asignatura": "Geografía Física",
+    "numero_practica": 4,
+    "nombre_practica": "Estudio de suelos",
+    "numero_alumnos": 6,
+    "fecha_y_hora": "2025-01-28 17:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Cristina Herrera Martínez",
+    "nombre_laboratorio": "Laboratorio de Biología Celular",
+    "asignatura": "Biología Celular",
+    "numero_practica": 6,
+    "nombre_practica": "Observación de células vegetales",
+    "numero_alumnos": 4,
+    "fecha_y_hora": "2025-01-29 09:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "David Álvarez Gómez",
+    "nombre_laboratorio": "Laboratorio de Física",
+    "asignatura": "Física I",
+    "numero_practica": 7,
+    "nombre_practica": "Cálculo de la aceleración debida a la gravedad",
+    "numero_alumnos": 3,
+    "fecha_y_hora": "2025-01-28 12:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Pablo García López",
+    "nombre_laboratorio": "Laboratorio de Matemáticas",
+    "asignatura": "Álgebra Lineal",
+    "numero_practica": 3,
+    "nombre_practica": "Sistemas de ecuaciones lineales",
+    "numero_alumnos": 2,
+    "fecha_y_hora": "2025-01-29 11:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Isabel Ruiz Sánchez",
+    "nombre_laboratorio": "Laboratorio de Biología Molecular",
+    "asignatura": "Microbiología",
+    "numero_practica": 4,
+    "nombre_practica": "Cultivo de bacterias",
+    "numero_alumnos": 5,
+    "fecha_y_hora": "2025-01-29 10:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Luis Miguel Gómez Rodríguez",
+    "nombre_laboratorio": "Laboratorio de Física",
+    "asignatura": "Electromagnetismo",
+    "numero_practica": 9,
+    "nombre_practica": "Campo eléctrico de un dipolo",
+    "numero_alumnos": 4,
+    "fecha_y_hora": "2025-01-29 13:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "María Fernanda López Díaz",
+    "nombre_laboratorio": "Laboratorio de Química Inorgánica",
+    "asignatura": "Química Inorgánica II",
+    "numero_practica": 5,
+    "nombre_practica": "Reacciones de complejación",
+    "numero_alumnos": 3,
+    "fecha_y_hora": "2025-01-29 14:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Ricardo Javier Navarro Torres",
+    "nombre_laboratorio": "Laboratorio de Matemáticas",
+    "asignatura": "Geometría Analítica",
+    "numero_practica": 2,
+    "nombre_practica": "Ecuaciones de la recta y la circunferencia",
+    "numero_alumnos": 3,
+    "fecha_y_hora": "2025-01-28 14:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Valentina Ruiz Pérez",
+    "nombre_laboratorio": "Laboratorio de Ciencias Ambientales",
+    "asignatura": "Cambio Climático",
+    "numero_practica": 8,
+    "nombre_practica": "Análisis de gases de efecto invernadero",
+    "numero_alumnos": 7,
+    "fecha_y_hora": "2025-01-29 12:30",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  },
+  {
+    "nombre_completo": "Ezequiel Jiménez García",
+    "nombre_laboratorio": "Laboratorio de Biología Celular",
+    "asignatura": "Bioquímica",
+    "numero_practica": 5,
+    "nombre_practica": "Determinación de proteínas en sangre",
+    "numero_alumnos": 5,
+    "fecha_y_hora": "2025-01-29 15:00",
+    "foto": "https://res.cloudinary.com/duiwvp6nd/image/upload/v1736527166/Perfiles/hs7qg2rehj6ted13rlbu.png"
+  }
+]

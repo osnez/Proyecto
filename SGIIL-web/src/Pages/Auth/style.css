@@ -1,0 +1,222 @@
+/* ESTILOS PARA FORMULARIO DE LOGIN */
+.login-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 600px;
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  border-radius: 25px;
+  padding: 2rem 0;
+  text-align: left;
+}
+
+.login-form .rounded-link {
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  width: 30px;
+  height: 30px;
+  background-color: var(--accent-color);
+}
+
+.login-form .logo {
+  z-index: 1;
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  width: 50px;
+  height: auto;
+}
+
+.login-form h1 {
+  width: 100%;
+  margin-left: 2rem;
+  color: #fff;
+  margin-bottom: 1rem;
+}
+
+.login-form .form-image {
+  width: 100%;
+  max-width: 400px;
+  position: absolute;
+  top: -35%;
+  left: 50%;
+  height: auto;
+  z-index: 1;
+  transform: translateX(-50%);
+}
+
+.login-container .group-container {
+  width: 100%;
+  margin-top: 6.5rem;
+}
+
+.login-form .button {
+  margin-top: 10px;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.login-form .type1::after {
+  background-color: #fff;
+}
+
+.login-form .button:hover {
+  background-color: #fff;
+  box-shadow: 1px 1px 200px #fff;
+  color: var(--primary-color);
+  border: none;
+}
+
+.login-container p {
+  color: var(--text-color);
+  margin-top: 20px;
+  font-size: 0.9em;
+}
+
+.login-container a {
+  color: var(--primary-color);
+  transition: all 0.4s ease;
+}
+
+.login-container a:hover {
+  color: var(--hover-color);
+  transform: scale(1.1);
+}
+
+/* ESTILOS PARA FORMULARIO DE REGISTRO */
+.register-container {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.register-form {
+  width: 100%;
+  max-width: 800px;
+  background-color: var(--primary-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  position: relative;
+  border-radius: 25px 25px 0 0;
+  padding: 2rem 0;
+  text-align: left;
+}
+
+.register-form .rounded-link {
+  position: absolute;
+  top: 3%;
+  left: 3%;
+  width: 30px;
+  height: 30px;
+  background-color: var(--accent-color);
+}
+
+.register-form .logo {
+  z-index: 1;
+  position: absolute;
+  top: 5%;
+  right: 5%;
+  width: 50px;
+  height: auto;
+}
+
+.register-form h1 {
+  width: 100%;
+  margin-left: 3rem;
+  color: #fff;
+  margin-bottom: 1rem;
+  margin-top: 1.5rem;
+}
+
+.register-form .form-image {
+  width: 100%;
+  max-width: 400px;
+  position: absolute;
+  top: -60%;
+  left: 50%;
+  height: auto;
+  z-index: -1;
+  transform: translateX(-50%);
+}
+
+.register-form .button {
+  margin-top: 10px;
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.register-form .type1::after {
+  background-color: #fff;
+}
+
+.register-form .button:hover {
+  background-color: #fff;
+  box-shadow: 1px 1px 200px #fff;
+  color: var(--primary-color);
+  border: none;
+}
+
+.register-form p {
+  color: #fff;
+  margin-top: 20px;
+  font-size: 0.8em;
+}
+
+.register-form a {
+  color: var(--accent-color);
+  transition: all 0.4s ease;
+}
+
+.register-form a:hover {
+  color: #fff;
+  transform: scale(1.1);
+}
+
+/* MEDIA QUERYS */
+
+@media screen and (max-width: 768px) {
+  .login-form .form-image {
+    width: 80%;
+    top: -30%;
+  }
+
+  .register-form .form-image {
+    top: -55%;
+  }
+}
+
+@media screen and (max-width: 390px) {
+  .login-form .form-image {
+    top: -23%;
+  }
+
+  .register-form .form-image {
+    top: -45%;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .register-form .form-image {
+    top: -35%;
+  }
+}

@@ -1,0 +1,379 @@
+.detail-banner {
+  background-color: rgba(240, 255, 255, 0.6);
+  backdrop-filter: blur(2px);
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  height: 100%;
+  max-height: 250px;
+  border-radius: 35px;
+  padding: 2rem;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.detail-banner img {
+  width: 200px;
+  height: 200px;
+  border-radius: 25px;
+}
+
+.detail-banner-info {
+  flex: 2;
+  padding: 0 2rem;
+}
+
+.detail-banner-info h1 {
+  width: 100%;
+  color: var(--primary-color);
+  font-size: 2.5em;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+.detail-banner-info h2 {
+  width: 100%;
+  color: var(--text-primary);
+  font-size: 2em;
+}
+.detail-banner-info h3 {
+  width: 100%;
+  color: var(--text-primary);
+  font-size: 1.4em;
+}
+
+.detail-banner .schedule-card-container {
+  flex: 1;
+  overflow-x: auto;
+}
+
+/* =========================> SLIDER */
+
+.swiper{
+  height: 100%;
+}
+
+.swiper-container {
+  height: 100%;
+}
+
+.swiper-slide {
+  background: rgba(255, 255, 255, 0.7);
+  height: 100%;
+  padding: 1rem 2rem;
+  border-radius: 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+
+.swiper-pagination-bullet {
+  width: 12px;
+  height: 12px;
+  margin: 0 4px;
+  background-color: var(--text-primary);
+  opacity: 1;
+  transition: background-color 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--primary-color);
+  filter: drop-shadow(0 0 5px var(--primary-color));
+}
+
+.slider-title {
+  color: var(--primary-color);
+  font-weight: 600;
+  letter-spacing: 3px;
+  margin-bottom: 10px;
+}
+
+.slide-card-wrapper {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 0 2rem;
+  overflow-y: auto;
+}
+
+/* ========================> TARJETAS DE PRESTAMOS */
+.loan-card {
+  width: 100%;
+  padding: 1rem;
+  border-radius: 0 15px 15px 0;
+  box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.loan-card h2 {
+  color: var(--text-primary);
+  font-weight: 600;
+}
+
+.loan-card p {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.sanction {
+  border-left: 4px solid #ff4d4f;
+}
+
+.request {
+  border-left: 4px solid steelblue;
+}
+
+.history {
+  border-left: 4px solid springgreen;
+}
+
+/* Detalles del préstamo */
+.loan-details-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  z-index: 1000;
+  animation: fadeIn 0.3s ease-in-out;
+  max-height: 80vh;
+  overflow-y: auto;
+}
+
+.loan-details-form h2 {
+  font-size: 1.5em;
+  margin-bottom: 20px;
+}
+
+.loan-detail-item {
+  padding: 10px 0;
+  border-bottom: 2px solid var(--accent-color);
+}
+.loan-detail-item img {
+  width: 150px;
+  height: 200px;
+}
+
+.loan-detail-item:last-child {
+  border-bottom: none;
+}
+
+.loan-detail-item p {
+  margin: 5px 0;
+}
+
+/* Botón para cerrar */
+.close-detail-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: #ff4d4f;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease;
+}
+
+.close-button:hover {
+  background: var(--accent-color);
+}
+
+/* =================================> TARJETAS DE HORARIOS */
+
+.slider-detail-container {
+  flex: 1;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+.schedule-cards-wrapper {
+  display: flex;
+  gap: 20px;
+}
+
+.schedule-card {
+  background-color: white;
+  width: 100%;
+  height: auto;
+  padding: 1rem;
+  border-radius: 30px;
+}
+
+.schedule-card h2 {
+  color: var(--primary-color);
+  font-size: 1.5em;
+}
+
+.schedule-card p {
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.register-icon-container {
+  display: flex;
+  justify-content: end;
+  color: var(--accent-color);
+}
+
+.register-icon {
+  width: 25px;
+  height: 25px;
+}
+
+.schedule-modal-button {
+  position: relative;
+  width: 50px;
+  height: 50px;
+  border-radius: 25px;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--text-secondary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  position: absolute;
+  top: 10%;
+  right: 5%;
+  animation: pulsate-bck 0.5s ease-in-out infinite both;
+}
+
+.schedule-number{
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  color: #fff;
+  background-color: #ff4d4f;
+  position: absolute;
+  top: -20%;
+  right: -20%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.3em;
+}
+
+@keyframes pulsate-bck {
+  0% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+  50% {
+    -webkit-transform: scale(0.9);
+    transform: scale(0.9);
+  }
+  100% {
+    -webkit-transform: scale(1);
+    transform: scale(1);
+  }
+}
+
+/* MODAL DE HORARIOS*/
+.schedule-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5); /* Fondo oscuro */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 3;
+}
+
+.schedule-modal-content {
+  background-color: aliceblue;
+  padding: 2rem;
+  border-radius: 8px;
+  width: 80%;
+  max-width: 600px;
+  height: 80%;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+  overflow-y: auto;
+}
+
+.close-modal-button {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: transparent;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+@media (max-width: 820px) {
+  .detail-banner img {
+    width: 100px;
+    height: 100px;
+  }
+
+  .detail-banner-info {
+    flex: 1;
+  }
+
+  .detail-banner-info h1 {
+    font-size: 1.7em;
+  }
+  .detail-banner-info h2 {
+    font-size: 1.4em;
+  }
+  .detail-banner-info h3 {
+    font-size: 1em;
+  }
+
+  .schedule-modal-button {
+    display: flex;
+  }
+
+  .schedule-card-container {
+    display: none;
+  }
+}
+
+@media (max-width: 490px) {
+  .detail-banner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .detail-banner img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .detail-banner-info h1 {
+    font-size: 1.5em;
+  }
+  .detail-banner-info h2 {
+    font-size: 1em;
+  }
+  .detail-banner-info h3 {
+    font-size: 0.8em;
+  }
+
+  .slide-card-wrapper {
+    padding: 0 0.3rem;
+  }
+}

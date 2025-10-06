@@ -1,0 +1,84 @@
+/* src/Components/Forms/formStyles.css */
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 30px;
+  background-color: #fff;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.form-container h2 {
+  font-size: 2rem;
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group label {
+  width: 100%;
+  text-align: left;
+  padding-left: 1.3rem;
+  font-size: 1rem;
+  color: #333;
+  font-weight: 600;
+}
+
+.form-group input {
+  padding: 12px 1.5rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 30px;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: var(--accent-color);
+}
+
+.form-group input[type='number'] {
+  -moz-appearance: textfield; 
+}
+
+.form-actions {
+  display: flex;
+  justify-content: center;
+}
+
+.form-actions button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  background-color: var(--accent-color);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.form-actions button:hover {
+  background-color: var(--accent-hover);
+}
+
+.form-actions button:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+/* Estilos adicionales para una mejor experiencia visual */
+.form-container .form-group input::placeholder {
+  color: #888;
+}
+
+.form-container .form-group input:focus::placeholder {
+  color: transparent;
+}

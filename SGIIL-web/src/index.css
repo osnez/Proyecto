@@ -1,0 +1,54 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  --bg-color: #e7f0f1;
+  --primary-color: #9f2241;
+  --secondary-color: #c4c4c4;
+  --accent-color: #ff8a65;
+  --accent-hover: #e57353;
+  --text-primary: #3e4a50;
+  --text-secondary: #7b8c93;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+/* Color de fondo del scroll */
+::-webkit-scrollbar-track {
+  background: var(--bg-color);
+  border-radius: 10px;
+}
+
+/* Color de la barra del scroll */
+::-webkit-scrollbar-thumb {
+  background: var(--primary-color);
+  border-radius: 10px;
+}
+
+/* Agregar un borde alrededor del scroll */
+::-webkit-scrollbar-thumb:hover {
+  background: #7c1a33;
+}
+
+body {
+  background: var(--bg-color);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+a {
+  text-decoration: none;
+}

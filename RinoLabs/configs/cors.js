@@ -1,0 +1,23 @@
+import cors from "cors";
+
+const ORIGINS = [
+  "http://localhost:5173",
+  "http://localhost:5174",
+  "https://rinolabs.vercel.app",
+];
+
+export const corsMiddleware = ({ acceptedOrigins = ORIGINS } = {}) =>
+  cors({
+    origin: (origin, callback) => {
+      if (acceptedOrigins.includes(origin)) {
+        return callback(null, true);
+      }
+
+      if (!origin) {
+        return callback(null, true);
+      }
+
+      return callback(new Error("Not allowed by CORS"));
+    },
+    credentials: true,
+  });

@@ -1,0 +1,117 @@
+/* General styles for the chart container */
+.chart-container {
+  max-width: 1200px;
+  height: 70%;
+  margin: 20px auto;
+}
+
+/* Title styling */
+.chart-container h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: var(--primary-color);
+}
+
+/* Flex container for the chart */
+.chart-container .chart-wrapper {
+  width: 93%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+/* Flex container for the chart itself */
+.chart-container .chart-wrapper .chart {
+width: 100%;
+height: 100%;
+}
+
+/* Container for the images below the chart */
+.chart-container .image-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.chart-container .image-container img {
+  width: 50px;
+  height: 50px;
+  border-radius: 5px;
+}
+
+.chart-container .image-container p {
+  font-size: 0.9rem;
+  margin-top: 5px;
+  color: #333;
+}
+
+.radio-button-container {
+  width: 100%;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  padding: 1rem;
+  overflow: hidden;
+}
+
+.radio-button {
+  display: inline-block;
+  position: relative;
+  cursor: pointer;
+}
+
+.radio-button__input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.radio-button__label {
+  display: inline-block;
+  padding-left: 30px;
+  margin-bottom: 10px;
+  position: relative;
+  font-size: 15px;
+  color: var(--text-color);
+  font-weight: 600;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.radio-button__custom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid #555;
+  transition: all 0.3s ease;
+}
+
+.radio-button__input:checked + .radio-button__label .radio-button__custom {
+  background-color: var(--primary-color);
+  border-color: transparent;
+  transform: scale(0.8);
+  box-shadow: 0 0 20px #f54c4c80;
+}
+
+.radio-button__input:checked + .radio-button__label {
+  color: var(--primary-color);
+}
+
+.radio-button__label:hover .radio-button__custom {
+  transform: scale(1.2);
+  border-color: var(--primary-color);
+  box-shadow: 0 0 20px #f54c4c80;
+}

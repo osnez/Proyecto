@@ -1,0 +1,64 @@
+.labs-card-container{
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  padding: 1.5rem;
+  gap: 32px;
+  position: relative;
+}
+
+.loader-container{
+  position: absolute;
+  top: 45%;
+  left: 50%;
+  transform: translate(-50%);
+}
+
+
+.pagination-container {
+  margin-top: 20px;
+  text-align: center;
+}
+
+.pagination {
+  display: inline-block;
+  list-style-type: none;
+  padding: 0;
+}
+
+.page-item {
+  display: inline;
+  margin: 0 5px;
+}
+
+.page-link {
+  color: var(--text-primary);
+  width: 40px;
+  height: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  border: 1px solid var(--accent-color);
+  border-radius: 50%;
+}
+
+.page-link:hover {
+  border-color: var(--accent-hover);
+  box-shadow: 0 0 20px var(--accent-hover);
+}
+
+.page-item.active .page-link {
+  background-color: var(--accent-color);
+  color: white;
+}
+
+.error-text{
+  position: absolute;
+  top: 35%;
+  left: 52%;
+  transform: translate(-50%);
+  font-size: 4em;
+  text-align: center;
+  color: var(--text-secondary);
+  font-weight: 600;
+}

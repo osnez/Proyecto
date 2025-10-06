@@ -1,0 +1,88 @@
+.inventory-content{
+    flex: 1;
+}
+
+/* Modal */
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000; /* Asegúrate de que el modal esté por encima de otros elementos */
+}
+
+.modal-content {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-bottom: 15px;
+  color: #333; /* Color del texto del encabezado */
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  color: #555; /* Color del texto de las etiquetas */
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #007bff; /* Color del borde al enfocar */
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.modal-buttons button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.modal-buttons button:first-child {
+  background-color: #28a745; /* Color del botón de Registrar */
+  color: white;
+}
+
+.modal-buttons button:first-child:hover {
+  background-color: #218838; /* Color al pasar el mouse sobre el botón de Registrar */
+}
+
+.modal-buttons button:last-child {
+  background-color: #dc3545; /* Color del botón de Cancelar */
+  color: white;
+}
+
+.modal-buttons button:last-child:hover {
+  background-color: #c82333; /* Color al pasar el mouse sobre el botón de Cancelar */
+}

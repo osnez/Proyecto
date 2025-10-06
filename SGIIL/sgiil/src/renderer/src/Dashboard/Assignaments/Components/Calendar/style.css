@@ -1,0 +1,206 @@
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, var(--primary-color), #f16b6b);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, var(--primary-color), #d74a4a);
+}
+
+.calendar-container {
+  width: 100%;
+  height: 330px;
+  overflow-y: auto;
+}
+
+.slider-container {
+  width: 70%;
+  flex: 1;
+  margin: 0 auto;
+}
+
+.slick-slide > div {
+  margin: 0 10px;
+}
+.slick-list {
+  margin: 0 -10px;
+}
+
+.slick-prev:before,
+.slick-next:before {
+  color: var(--primary-color);
+}
+
+.slick-prev.slick-disabled,
+.slick-next.slick-disabled {
+  opacity: 0.5;
+  color: gray;
+}
+
+.card {
+  background: rgba(231, 240, 241, 0.2);
+  box-shadow: 3px 2px 8px rgba(0, 0, 0, 0.6);
+  border-radius: 8px;
+  overflow: hidden;
+  height: 200px;
+  cursor: grab;
+}
+
+.card-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.card-top > img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.card-bottom {
+  width: 100%;
+  height: 100%;
+  margin-top: -10px;
+  padding: 0.1rem 1rem;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(3px);
+}
+
+.card-bottom .card-title {
+  width: 100%;
+  flex: 1;
+  white-space: nowrap;
+}
+
+.card-bottom h1 {
+  color: var(--primary-color);
+  margin: 1rem;
+  font-size: 100%;
+  text-align: center;
+}
+
+.card-bottom p {
+  color: var(--title-color);
+  font-size: 0.8em;
+}
+
+/*#region ESTILOS DE CALENDARIO */
+.rbc-overflowing {
+  border: none;
+}
+
+.rbc-day-bg {
+  border: 1px solid #ddd;
+  padding: 10px;
+}
+
+.rbc-header {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 10px;
+}
+
+/* Aumentar la altura de las filas de los días */
+.rbc-time-slot {
+  min-height: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.rbc-day-slot {
+  min-height: 80px;
+}
+
+.rbc-allday-cell {
+  display: none;
+}
+
+/* Resaltar el día actual */
+.rbc-day-today {
+  background-color: transparent;
+}
+
+.hidden-day {
+  display: none !important;
+}
+
+.rbc-day-slot .rbc-event {
+  border: 1px solid salmon;
+}
+
+/* Personalización de los eventos */
+.rbc-event {
+  background-color: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(2px);
+  color: var(--text-primary);
+  border-radius: 15px;
+  padding: 10px;
+  font-size: 1rem;
+  white-space: normal;
+  word-wrap: break-word;
+  max-width: 100%;
+  transition: all 0.4s ease;
+}
+
+.rbc-event.rbc-selected {
+  background-color: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--accent-color);
+}
+
+.rbc-event.rbc-selected {
+  outline: 5px auto var(--primary-color);
+}
+
+/* Cambiar el color de los eventos al pasar el mouse */
+.rbc-event:hover {
+  background-color: rgba(0, 0, 0, 0.1);
+  transform: scale(1.01);
+  cursor: pointer;
+}
+
+.calendar-card-content {
+  width: 100%;
+  color: var(--primary-color);
+  font-weight: 500;
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem;
+  gap: 0.5rem;
+}
+
+.calendar-card-content img {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+}
+
+/* #endregion */
+
+.assignament-calendar-container .confirm-button {
+  cursor: pointer;
+  color: #fff;
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 30px;
+  padding: 1rem;
+  position: absolute;
+  bottom: 2%;
+  right: 3%;
+  transition: all 0.3s ease;
+}
+
+.assignament-calendar-container .confirm-button:hover {
+  color: #fff;
+  background-color: #cf3434;
+  box-shadow: 2px 2px 15px #cf3434;
+}

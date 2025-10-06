@@ -1,0 +1,68 @@
+/* Barra de secciones */
+
+.section-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.5rem;
+  padding-left: 0;
+}
+
+.section-options {
+  display: flex;
+  gap: 20px;
+}
+
+.section-bar .buttons-selection {
+  width: wrap-content;
+  border-radius: 50px;
+  background-color: #e1e1e1;
+}
+
+.section-options button {
+  background-color: transparent;
+  border: none;
+  color: var(--text-primary);
+  font-size: 14px;
+  cursor: pointer;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+  padding: 0.8rem 2rem;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+
+.section-options button.active {
+  background-color: var(--primary-color);
+  color: #fff;
+  font-weight: 700;
+  transform: scale(1.05);
+  border-radius: 50px;
+  transition: all 0.3s ease;
+}
+
+.section-options button:hover {
+  transform: scale(1.1);
+  border-radius: 50px;
+}
+
+/* Botón de registro */
+
+.register-item-button {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 0.7rem 2rem;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 14px;
+  cursor: pointer;
+  border-radius: 50px;
+  transition: background-color 0.3s ease;
+}
+
+.register-item-button:hover {
+  background-color: var(--accent-hover);
+}

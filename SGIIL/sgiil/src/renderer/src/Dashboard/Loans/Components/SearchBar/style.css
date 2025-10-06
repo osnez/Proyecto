@@ -1,0 +1,35 @@
+.inputBox_container {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  max-width: 50em;
+  width: fit-content;
+  height: fit-content;
+  background-color: #fff;
+  border: 1px solid var(--primary-color);
+  border-radius: 2em;
+  overflow: hidden;
+  position: absolute;
+  top: 6.5%;
+  right: 5%;
+}
+
+.search_icon {
+  height: 1em;
+  padding: 0 0.5em 0 0.8em;
+  fill: #abb2bf;
+}
+
+.inputBox {
+  background-color: transparent;
+  color: var(--text-color);
+  outline: none;
+  width: 100%;
+  border: 0;
+  padding: 0.5em 1.5em 0.5em 0;
+  font-size: 1em;
+}
+
+::placeholder {
+  color: #abb2bf;
+}

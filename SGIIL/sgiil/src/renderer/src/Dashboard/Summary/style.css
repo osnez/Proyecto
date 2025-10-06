@@ -1,0 +1,102 @@
+.card-grid-container {
+  flex: 1;
+  display: grid;
+  gap: 25px;
+  padding: 1rem 0;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  grid-template-areas:
+    'charts details'
+    'charts cards';
+}
+
+.charts {
+  grid-area: charts;
+}
+
+.details {
+  gap: 15px;
+  grid-area: details;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-areas: 'detail-cards detail-cards';
+}
+
+.card-detail-container {
+  grid-area: detail-cards;
+  display: flex;
+  gap: 15px;
+}
+
+.details .card-detail{
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  position: relative;
+}
+
+.details .card-detail h1{
+  width: 100%;
+  font-size: 18px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.details .card-detail h2{
+  position: absolute;
+  bottom: -12%;
+  right: 15%;
+  font-size: 40px;
+  font-weight: 400;
+  color: var(--accent-color);
+}
+
+.cards {
+  grid-area: cards;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.cards .pie-chart {
+  flex: 1.5;
+  height: 100%;
+  position: relative;
+}
+
+.cards .pie-chart h1 {
+  font-size: 1em;
+  font-weight: 700;
+  color: var(--primary-color);
+  text-align: left;
+  position: absolute;
+  bottom: 2%;
+  right: 8%;
+}
+
+.cards .sanctions {
+  flex: 1;
+  height: 100%;
+}
+
+.cards .sanctions h1 {
+  font-size: 1.7em;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+.cards .sanctions h2 {
+  margin-top: 15px;
+  font-size: 3.3em;
+  color: var(--text-primary);
+  font-weight: 600;
+  text-align: right;
+}
+
+.cards .sanctions img {
+  width: 120px;
+  height: auto;
+  position: absolute;
+  bottom: 20%;
+  right: 20%;
+}
